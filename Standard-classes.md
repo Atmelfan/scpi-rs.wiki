@@ -1,34 +1,15 @@
 # Standard classes
-The
+The scpi_instrument::class::\<class> module is meant to simplify the implementation of \<class> instrument class. Not all SCPI instrument classes may be implemented, these are left for the designer to implement for their specific instrument.
 
 # Organisation
 Modules within braces `[]` indicates that it is an extended (i.e. optional) functionality.
 * `scpi_instrument`
 	* `::class` - Standard instrument classes
-		* `::meter` - The Digital meter class. Keyword is a compound of the meter functions (example: `DCVOLTMETER|ACVOLTMETER|OHMMETER`).
-			* `::meter_fn`
-				* [ ] `::dcvoltmeter`
-				* [ ] `::acvoltmeter`
-				* [ ] `::dcammeter`
-				* [ ] `::acammeter`
-				* [ ] `::ohmmeter`
-				* [ ] `::fohmmeter`
-			* [ ] `[::etrigger]`
-			* [ ] `[::terminals]`
-			* [ ] `[::ocompensated]`
-		* `::dcpsupply` - The DC power supply class. Keyword is `DCPSUPPLY`.
-			* [ ] `[::measure]`
-			* [ ] `[::multiple]`
-			* [ ] `[::trigger]`
-		* `::rfsource` - The RF source class. Keyword is `RFSOURCE`.
-			* [ ] `[::am]`
-			* [ ] `[::fm]`
-			* [ ] `[::pulm]`
-			* [ ] `[::fasweep]`
-			* [ ] `[::fssweep]`
-			* [ ] `[::pasweep]`
-			* [ ] `[::pssweep]`
-			* [ ] `[::flist]`
-			* [ ] `[::marker]`
-			* [ ] `[::trigger]`
-			* [ ] `[::reference]`
+		* `::<class>` - Some other class.
+			* `::prelude` - Traits/commands for required functionality
+			* `[::<additional function>]...` - Traits/commands for additional functionality
+		* `::meter` - The Digital meter class is a bit special as it depends on which meter functions it implements.
+			* `::meter_fn` - Digital meter functions
+				* `[::<function>]...` Traits/commands for \<function>
+			* `::prelude` - Traits/commands for required functionality
+			* `[::<additional function>]...` - Traits/commands for additional functionality
