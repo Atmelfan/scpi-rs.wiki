@@ -1,6 +1,9 @@
 # Standard classes
 The scpi_instrument::class::\<class> module is meant to simplify the implementation of \<class> instrument class. Not all SCPI instrument classes may be implemented, these are left for the designer to implement for their specific instrument.
 
+# Available classes
+* None
+
 # Organisation
 Modules within braces `[]` indicates that it is an extended (i.e. optional) functionality.
 * `scpi_instrument`
